@@ -6,11 +6,11 @@ Instructor: Abhay Sharma
 
 Carla Sullivan, Tim Hopkins, Nelvin Joy, Paul Fu 
 
-Friday March 15, 2019 
+Friday, March 15, 2019 
 
  
 
-Project Title: Final Project (?)  
+Project Title: Agency website design and development  
 
  
 
@@ -46,6 +46,6 @@ Our secondary audience is our client – students in the School of Media Design 
 
 Project Management Plan: 
 
-Each week, out team will meet on Monday afternoons (4:40-6:30pm) at Algonquin College to touch base and work collaboratively on our project. We will use WhatsApp chat to communicate with one another and coordinate meetings outside of class time, and video-chat for conference calling if need be. We will also rely on the GitHub Issues to assign tasks to group members.  
+Each week, our team will meet on Monday afternoons (4:40-6: 30 pm) at Algonquin College to touch base and work collaboratively on our project. We will use WhatsApp chat to communicate with one another and coordinate meetings outside of class time, and video-chat for conference calling if need be. We will also rely on GitHub Issues to assign tasks to group members.  
 
  
